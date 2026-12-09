@@ -36,12 +36,6 @@ In our original CVPR 2026 implementation, CRFT was trained and evaluated at a do
 
 This update significantly enhances the practical applicability of CRFT, enabling accurate high-resolution cross-modal image registration while preserving its training efficiency.
 
-## Data Preparation
-
-To evaluate/train CRFT, you will need to download the required datasets.
-
-* [RoadScene](https://pan.baidu.com/s/1MLmwlUf2jdWdWSVQwwQt2w?pwd=kr84)
-* [OSdataset](https://pan.baidu.com/s/1C-YckJJvCNULfpMQxy_yfA?pwd=mj8d)
 
 You can create symbolic links to wherever the datasets were downloaded in the `datasets` folder.
 
